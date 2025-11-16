@@ -1,0 +1,35 @@
+High hepatic extraction ratio drugs:
+Glyceryl trinitrate
+Verapamil
+Propanolol
+Lignocaine
+Morphine
+Ketamine
+Metoprolol
+Propofol
+
+Low hepatic extraction ratio drugs
+
+Diazepam
+Lorazepam
+Warfarin
+Phenytoin
+Carbamazepine
+Theophylline
+Methadone
+Rocuronium
+
+For drugs with low intrinsic clearance:
+1. Hepatic extraction ratio will drop more rapidly with increasing hepatic blood flow
+2. Hepatic clearance will not increase significantly with increasing blood flow
+
+For drugs with high intrinsic clearance:
+1. Hepatic clearance will increase in a fairly linear fashion, in proportion to hepatic blood flow
+2. Increasing the intrinsic clearance will have diminishing effect on total hepatic clearance 
+
+Drugs with a high first pass clearance will have greater individual variability in plasma concentration.
+Drugs with a high first pass clearance will have a greater difference between the oral and IV doses
+The oral bioavailablility of drugs with a high first pass clearance will be more affected by drug interactions which change enzyme kinetics
+In the presence of portosystemic shunts, some portal blood bypasses first pass clearance and therefore bioavailability of drugs with a high first pass clearance will be increased
+Giving IV and oral doses of drugs with high first-pass metabolism and nonzero renal clearance will generate different quantities of metabolites (oral administration will produce more), which is important if these metabolites are toxic
+
